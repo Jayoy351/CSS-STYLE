@@ -1,0 +1,216 @@
+body {
+  margin: 2;
+  padding: 2;
+  font-family: 'Raleway', sans-serif;
+  background: #a47449 url('https://www.transparenttextures.com/patterns/wood-pattern.png') repeat;
+  color: #3e2c20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url('https://i.pinimg.com/1200x/79/0a/a4/790aa40cff6674294e0e430f2d14d0f1.jpg') repeat; 
+  opacity: 0.18; 
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+.coffee-beans-top {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: 500px;              
+  object-fit: cover;
+  opacity: 0.10;         
+  z-index: 2;
+  pointer-events: none;
+  transform: rotate(180deg);
+}
+
+.coffee-beans-side {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 600px; 
+  object-fit: cover;
+  opacity: 0.16; 
+  z-index: 3;
+  pointer-events: none;
+}
+
+
+.main {
+  background: #f4eade;
+  padding: 3rem 2rem;
+  border-radius: 60px 60px 40px 40px / 120px 120px 20px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  max-width: 500px;
+  width: 80%;
+  text-align: center;
+  border: 4px solid #8c5c3b;
+  position: relative;
+  border-top-left-radius: 270px;
+  border-top-right-radius: 270px;
+  overflow-y: auto; 
+}
+
+.title-arch {
+  margin-bottom: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  user-select: none;
+}
+
+.title-arch svg {
+  width: 100%;
+  max-width: 500px;
+  height: 120px;
+  display: block;
+}
+
+.svg-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  fill: #5a3825;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+.section {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+  background: transparent;
+  color: #3e2c20;
+  border-radius: 0;
+  border-bottom: 1px dotted #c9a98c;
+  font-family: 'Dancing Script', cursive;
+  font-weight: bold;
+  text-align: left;
+}
+
+.items {
+  list-style: none;
+  font-weight: bold;
+  padding: 0;
+  margin: 0;
+  color: #8c5c3b;
+}
+
+.items li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.5rem;
+  background: #fdfaf6;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+
+.items li span {
+  font-weight: bold;
+  color: #8c5c3b;
+}
+
+.items li:hover {
+  background: #f1e3d3;
+  color: #3a1f0b;
+  cursor: pointer;
+}
+
+.side-decor {
+  position: fixed;
+  top: 20%;
+  transform: translateY(-50%);
+  z-index: 11;
+  opacity: 0.93;
+  pointer-events: none;
+
+}
+.side-decor-left {
+  top: 9%;
+  left: 0;
+  margin-left: 80px;
+  width: 350px;
+  transform: rotate(-25deg);      
+
+}
+.side-decor-right {
+  right: 0;
+  margin-right: 200px;  
+  width: 240px;       
+  filter: drop-shadow(0 4px 10px rgba(80,40,20,0.13));
+}
+
+.bottom-side.side-decor-left {
+  top: 58%;  
+  width: 350px;
+  margin-left: 75px;
+}
+.bottom-side.side-decor-right {
+  top: 70%;
+  width: 350px;
+  margin-right: 60px;
+}
+
+.copyright {
+  position: fixed;
+  bottom: 18px;
+  right: 28px;
+  font-size: 1.1rem;
+  font-family: 'Raleway', sans-serif;
+  color: #5a3825;
+  background: rgba(255,255,255,0.38);
+  padding: 6px 18px;
+  border-radius: 16px;
+  box-shadow: 0 1px 8px rgba(80,60,40,0.16);
+  z-index: 99;
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 1.1rem 0.5rem;
+    border-radius: 18px;
+    max-width: 97vw;
+    margin: 0.5rem auto;
+  }
+  .title-arch svg {
+    font-size: 1.4rem;
+    max-width: 97vw;
+    height: 70px;
+  }
+  .svg-title {
+    font-size: 1.5rem;
+  }
+  .items li {
+    font-size: 0.96rem;
+    padding: 0.5rem 0.4rem;
+  }
+  .menu-section {
+    margin-bottom: 1.2rem;
+  }
+}

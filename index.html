@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Menu</title>
+
+  <!-- Google Font for Cafe Vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Base styles */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Raleway', sans-serif;
+      background: #f9f5ef url('https://www.transparenttextures.com/patterns/wood-pattern.png') repeat;
+      color: #3e2c20;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Menu box */
+    .main {
+      background: #fff;
+      padding: 2rem 3rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      max-width: 400px;
+      width: 90%;
+      text-align: center;
+    }
+
+    /* Title */
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #5a3825;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid #d4b89f;
+      padding-bottom: 0.5rem;
+    }
+
+    /* Section headings */
+    .section {
+      font-size: 1.5rem;
+      margin: 1.5rem 0 1rem;
+      color: #704214;
+      font-weight: 600;
+    }
+
+    /* Items */
+    .items {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .items li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.6rem 0.8rem;
+      margin-bottom: 0.5rem;
+      background: #fdfaf6;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      transition: all 0.3s ease;
+    }
+
+    .items li span {
+      font-weight: bold;
+      color: #9c4a1a;
+    }
+
+    /* Hover effect */
+    .items li:hover {
+      background: #f1e3d3;
+      color: #3a1f0b;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 500px) {
+      .main {
+        padding: 1.5rem;
+      }
+      .title {
+        font-size: 1.8rem;
+      }
+      .section {
+        font-size: 1.3rem;
+      }
+      .items li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <h1 class="title">Cafe Menu</h1>
+
+    <h2 class="section">Drinks</h2>
+    <ul class="items">
+      <li>Coffee <span>P49.00</span></li>
+      <li>Macchiato <span>P39.00</span></li>
+      <li>Iced Americano <span>P79.00</span></li>
+    </ul>
+
+    <h2 class="section">Snacks</h2>
+    <ul class="items">
+      <li>Cookie <span>P20.00</span></li>
+      <li>Muffin <span>P30.00</span></li>
+      <li>Brownies <span>P29.00</span></li>
+    </ul>
+  </div>
+</body>
+</html>
